@@ -1,0 +1,28 @@
+# downloads and app data (never commit satellite data or personal settings)
+liss4_downloads/
+*.part
+_downloaded.json
+bhoonidhi_settings.json
+*.zip
+*.tif
+*.tiff
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+bhoonidhi_last_aoi.json
+bhoonidhi_last_search.json
+*.tmp
+
+# Copernicus / USGS pages
+*_settings.json
+*_last_aoi.json
+*_last_search.json
+copernicus_downloads/
+usgs_downloads/
+*.jp2
+*.SAFE/
+*_downloads/
