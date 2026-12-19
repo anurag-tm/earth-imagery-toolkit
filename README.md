@@ -350,6 +350,5 @@ Each provider is independent: its own code, login and settings file. STAC provid
 
 ## License
 
-[MIT](LICENSE) © 2026 Anurag Sharma, Glaciology Lab, Department of Remote Sensing & GIS, University of Jammu.
-
+[MIT](LICENSE) © 2026 Anurag Sharma
 Data © NRSC / ISRO, provided through Bhoonidhi.
